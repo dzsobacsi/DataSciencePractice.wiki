@@ -25,7 +25,12 @@ from sklearn.model_selection import cross_val_score
 score = cross_val_score(lr, x_data, y_data, cv=4)
 print(score)
 print(score.mean())
+```
 
+cross_val_predict returns a cross-validated estimate for each input data point
+```
+from sklearn.model_selection import cross_val_predict
+...
 ```
 
 ### Linear Regression
