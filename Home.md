@@ -19,9 +19,10 @@ from sklearn.model_selection import train_test_split
 x_train, x_test, y_train, y_test = train_test_split(x_data, y_data, test_size=0.3, random_state=1)
 ```
 ### Cross validation
+In the example below, lr is a linear regression model, cv is the number of folds we use for the cross validation.
 ```
 from sklearn.model_selection import cross_val_score
-...
+score = cross_val_score(lr, x_data, y_data, cv=4)
 
 ```
 
