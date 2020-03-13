@@ -9,6 +9,7 @@
 | Head | `df.head()` |
 | Data type of each column | `df.dtypes` |
 | Statistical summary | `df.describe()` |
+| Select some columns | `df[['column1', 'column2']]` |
 | Delete a column | `df.drop('price',axis=1, inplace=True)` |
 
 ## Seaborn
