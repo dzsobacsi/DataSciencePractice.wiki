@@ -8,6 +8,7 @@
 | Read a csv to a dataframe | `df = pd.read_csv("https:\\....")` |
 | Head | `df.head()` |
 | Data type of each column | `df.dtypes` |
+| Statistical summary | `df.describe()` |
 | Delete a column | `df.drop('price',axis=1)` |
 
 ## Seaborn
