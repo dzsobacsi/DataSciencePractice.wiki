@@ -39,7 +39,15 @@ lre.fit(x_train, y_train)
 print(lre.score(x_test, y_test))
 ```
 
-### Cross validation
+### Ridge Regression
+Linear regression with regularization parameter alpha
+```
+from sklearn.linear_model import Ridge
+rdg = Ridge(alpha=0.1)
+rdg.fit(x_train, y_train)
+```
+
+### Cross Validation
 cross_val_score returns a list of R^2-s for each partition used as a test set. In the example below, lr is a trained linear regression model, cv is the number of partitions we use for the cross validation.
 ```
 from sklearn.model_selection import cross_val_score
