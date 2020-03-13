@@ -14,6 +14,7 @@
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Mean of a column | `df['column'].mean()` |
 | Count the number of unique values | `df['column'].count_values()` |
+| Pairwise correlation of columns | `df.corr()` |
 
 ## Seaborn
 
