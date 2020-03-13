@@ -17,6 +17,11 @@
 
 ## Seaborn
 
+|  What  |  How  |
+|----|----|
+| Import seaborn| `import seaborn as sns` |
+| Boxplot | `ax = sns.boxplot(x="day", y="total_bill", data=tips)` |
+
 ## Sklearn
 
 ### Split data into training and testing data 
