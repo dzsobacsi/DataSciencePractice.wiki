@@ -13,6 +13,7 @@
 | Delete a column | `df.drop('price',axis=1, inplace=True)` |
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Mean of a column | `df['column'].mean()` |
+| Count the number of unique values | `df['column'].count_values()` |
 
 ## Seaborn
 
