@@ -31,6 +31,15 @@
 from sklearn.model_selection import train_test_split
 x_train, x_test, y_train, y_test = train_test_split(x_data, y_data, test_size=0.3, random_state=1)
 ```
+
+### Polynomial Features
+```
+from sklearn.preprocessing import PolynomialFeatures
+poly = PolynomialFeatures(2)
+X_poly = poly.fit_transform(X)
+Y_poly = poly.fit_transform(Y)
+```
+
 ### Linear Regression
 ```
 from sklearn.linear_model import LinearRegression
