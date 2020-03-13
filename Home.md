@@ -7,6 +7,7 @@
 | Import pandas| `import pandas as pd` |
 | Read a csv to a dataframe | `df = pd.read_csv("https:\\....")` |
 | Head | `df.head()` |
+| Data type of each column | `df.dtypes` |
 | Delete a column | `x_data=df.drop('price',axis=1)` |
 
 ## Seaborn
