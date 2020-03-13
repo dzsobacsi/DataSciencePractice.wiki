@@ -47,3 +47,4 @@ print(lre.score(x_test, y_test))
 |  What  |  How  |
 |----|----|
 | Hide output| `%%capture` |
+| Show plots inline in the notebook | `%matplotlib inline` |
