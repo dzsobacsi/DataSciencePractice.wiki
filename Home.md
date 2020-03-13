@@ -45,6 +45,7 @@ Linear regression with regularization parameter alpha
 from sklearn.linear_model import Ridge
 rdg = Ridge(alpha=0.1)
 rdg.fit(x_train, y_train)
+rdg.score(x_test, y_test)
 ```
 
 ### Cross Validation
