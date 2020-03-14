@@ -7,7 +7,7 @@
 | Read a Excel to a dataframe | `df = pd.read_excel("https:\\....", skiprows=range(10), skipfooter=2)` |
 | Head | `df.head()` |
 | Data type of each column | `df.dtypes` |
-| Column info | ´df.info()´ |
+| Column info | `df.info()` |
 | Statistical summary | `df.describe()` |
 | Select some columns | `df[['column1', 'column2']]` |
 | Delete a column | `df.drop('price',axis=1, inplace=True)` |
