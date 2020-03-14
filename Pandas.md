@@ -4,7 +4,7 @@
 |----|----|
 | Import pandas| `import pandas as pd` |
 | Read a csv to a dataframe | `df = pd.read_csv("https:\\....")` |
-| Read a Excel to a dataframe | `df = pd.read_excel("https:\\....", skiprows=range(10), skipfooter=2` |
+| Read a Excel to a dataframe | `df = pd.read_excel("https:\\....", skiprows=range(10), skipfooter=2)` |
 | Head | `df.head()` |
 | Data type of each column | `df.dtypes` |
 | Statistical summary | `df.describe()` |
