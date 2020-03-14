@@ -1,1 +1,15 @@
-sdf
+## Pandas
+
+|  What  |  How  |
+|----|----|
+| Import pandas| `import pandas as pd` |
+| Read a csv to a dataframe | `df = pd.read_csv("https:\\....")` |
+| Head | `df.head()` |
+| Data type of each column | `df.dtypes` |
+| Statistical summary | `df.describe()` |
+| Select some columns | `df[['column1', 'column2']]` |
+| Delete a column | `df.drop('price',axis=1, inplace=True)` |
+| Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
+| Mean of a column | `df['column'].mean()` |
+| Count the number of unique values | `df['column'].count_values()` |
+| Pairwise correlation of columns | `df.corr()` |
