@@ -1,0 +1,7 @@
+## Seaborn
+
+|  What  |  How  |
+|----|----|
+| Import seaborn| `import seaborn as sns` |
+| Boxplot | `ax = sns.boxplot(x="day", y="total_bill", data=tips)` |
+| Regplot | `ax = sns.regplot(x="total_bill", y="tip", data=tips)` |
