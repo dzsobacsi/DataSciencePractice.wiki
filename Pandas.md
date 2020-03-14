@@ -7,6 +7,7 @@
 | Read a Excel to a dataframe | `df = pd.read_excel("https:\\....", skiprows=range(10), skipfooter=2)` |
 | Head | `df.head()` |
 | Data type of each column | `df.dtypes` |
+| Number of rows and columns | `df.shape` |
 | Column info (name, non-null count, dtype of each column) | `df.info()` |
 | Statistical summary | `df.describe()` |
 | Select some columns | `df[['column1', 'column2']]` |
