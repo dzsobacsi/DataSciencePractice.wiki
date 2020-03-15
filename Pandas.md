@@ -23,6 +23,7 @@
 | Reset row indices back to numbers | `df.reset_index()` |
 || **Slicing the dataframe** |
 | Select a row | `df.loc[index]` |
+| Select one cell | `df.loc[index, column]` <br> `df.iloc[[x, y]]`|
 || **Manipulate data** |
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Pairwise correlation of columns | `df.corr()` |
