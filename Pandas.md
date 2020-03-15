@@ -23,6 +23,7 @@
 | Reset row indices back to numbers | `df.reset_index()` |
 || **Manipulate the dataframe** |
 | Transpose the dataframe | `df.transpose()` |
+| Sort according to a column | `df.sort_values(['column'], ascending=False, inplace=True)` |
 | Select a row | `df.loc[index]` |
 | Select a part of a row | `df.loc[index, ["names", "of", "the", "columns"]]` |
 | Filtering | `df[df["column"] == value]` | 
