@@ -32,4 +32,4 @@
 | Pairwise correlation of columns | `df.corr()` |
 || **Plotting** |
 | Line plot (either of a series or a dataframe) | `df.plot(kind='line', figsize=(10,6))` |
-| Area plot | `df.plot(kind='area', figsize=(10,6))` |
+| Area plot | `df.plot(kind='area', alpha=0.25, stacked=False, figsize=(10,6))` |
