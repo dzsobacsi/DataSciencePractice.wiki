@@ -29,3 +29,5 @@
 || **Manipulate data** |
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Pairwise correlation of columns | `df.corr()` |
+|| **Plotting** |
+| Line plot of a series | `sr.plot(kind='line')` |
