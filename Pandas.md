@@ -16,5 +16,6 @@
 | Mean of a column | `df['column'].mean()` |
 | Count the number of unique values | `df['column'].count_values()` |
 | Set a column as a row index | `df.set_index('Country', inplace=True)` |
+| Reset row indices back to numbers | `df.reset_index()` |
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Pairwise correlation of columns | `df.corr()` |
