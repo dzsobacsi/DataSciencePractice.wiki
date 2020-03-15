@@ -2,20 +2,25 @@
 
 |  What  |  How  |
 |----|----|
+|| **Set up and read data** |
 | Import pandas| `import pandas as pd` |
 | Read a csv to a dataframe | `df = pd.read_csv("https:\\....")` |
 | Read a Excel to a dataframe | `df = pd.read_excel("https:\\....", skiprows=range(10), skipfooter=2)` |
+|| **Basic info of the dataframe** |
 | Head | `df.head()` |
 | Data type of each column | `df.dtypes` |
 | Number of rows and columns | `df.shape` |
 | Column info (name, non-null count, dtype of each column) | `df.info()` |
 | Statistical summary | `df.describe()` |
+|| **Manipulate columns** |
 | Select some columns | `df[['column1', 'column2']]` |
 | Delete a column | `df.drop('price',axis=1, inplace=True)` |
 | Rename columns | `df.rename(columns={'OdName':'Country', 'AreaName':'Continent', 'RegName':'Region'}, inplace=True)` |
 | Mean of a column | `df['column'].mean()` |
 | Count the number of unique values | `df['column'].count_values()` |
+|| **Manipulate rows** |
 | Set a column as a row index | `df.set_index('Country', inplace=True)` |
 | Reset row indices back to numbers | `df.reset_index()` |
+|| **Manipulate data** |
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Pairwise correlation of columns | `df.corr()` |
