@@ -21,7 +21,8 @@
 || **Manipulate rows** |
 | Set a column as a row index | `df.set_index('Country', inplace=True)` |
 | Reset row indices back to numbers | `df.reset_index()` |
-|| **Slicing the dataframe** |
+|| **Manipulate the dataframe** |
+| Transpose the dataframe | `df.transpose()` |
 | Select a row | `df.loc[index]` |
 | Select a part of a row | `df.loc[index, ["names", "of", "the", "columns"]]` |
 | Filtering | `df[df["column"] == value]` | 
