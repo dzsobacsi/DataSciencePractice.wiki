@@ -4,4 +4,5 @@
 1. [Matplotlib](/dzsobacsi/DataSciencePractice/wiki/Matplotlib)
 1. [Seaborn](/dzsobacsi/DataSciencePractice/wiki/Seaborn)
 1. [Sklearn](/dzsobacsi/DataSciencePractice/wiki/Sklearn)
+1. [Numpy](/dzsobacsi/DataSciencePractice/wiki/Numpy)
 1. [IPython](/dzsobacsi/DataSciencePractice/wiki/IPython)
