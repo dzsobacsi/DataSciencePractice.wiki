@@ -31,4 +31,5 @@
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Pairwise correlation of columns | `df.corr()` |
 || **Plotting** |
-| Line plot (either of a series or a dataframe) | `df.plot(kind='line')` |
+| Line plot (either of a series or a dataframe) | `df.plot(kind='line', figsize=(10,6))` |
+| Area plot | `df.plot(kind='area', figsize=(10,6))` |
