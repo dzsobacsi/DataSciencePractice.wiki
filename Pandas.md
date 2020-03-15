@@ -21,6 +21,8 @@
 || **Manipulate rows** |
 | Set a column as a row index | `df.set_index('Country', inplace=True)` |
 | Reset row indices back to numbers | `df.reset_index()` |
+|| **Slicing the dataframe** |
+| Select a row | `df.loc[index]` |
 || **Manipulate data** |
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Pairwise correlation of columns | `df.corr()` |
