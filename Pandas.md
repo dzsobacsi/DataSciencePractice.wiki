@@ -35,3 +35,5 @@
 | Line plot (either of a series or a dataframe) | `df.plot(kind='line', figsize=(10,6))` |
 | Area plot | `df.plot(kind='area', alpha=0.25, stacked=False, figsize=(10,6))` |
 | Histogram | `df.plot(kind='hist', figsize=(10,6), xticks=bin_edges)` |
+| Bar chart | `df.plot(kind='bar', figsize=(10,6))` |
+| Horizontal bar chart | `df.plot(kind='barh', figsize=(10,6))` |
