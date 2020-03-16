@@ -28,6 +28,7 @@
 | Select a part of a row | `df.loc[index, ["names", "of", "the", "columns"]]` |
 | Filtering | `df[df["column"] == value]` | 
 | Select one cell | `df.loc[index, column]` <br> `df.iloc[[x, y]]`|
+| Group and sum <br> *after groupby, it is necessary to use some function like sum, count, mean, std, etc.* | `df.groupby("column", axis = 0).sum()` |
 || **Manipulate data** |
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Pairwise correlation of columns | `df.corr()` |
