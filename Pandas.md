@@ -38,3 +38,4 @@
 | Histogram | `df.plot(kind='hist', figsize=(10,6), xticks=bin_edges)` |
 | Bar chart | `df.plot(kind='bar', figsize=(10,6))` |
 | Horizontal bar chart | `df.plot(kind='barh', figsize=(10,6))` |
+| Pie chart | `df.plot(kind='pie')` |
