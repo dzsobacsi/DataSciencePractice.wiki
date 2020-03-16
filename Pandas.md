@@ -37,3 +37,4 @@
 | Histogram | `df.plot(kind='hist', figsize=(10,6), xticks=bin_edges)` |
 | Bar chart | `df.plot(kind='bar', figsize=(10,6))` |
 | Horizontal bar chart | `df.plot(kind='barh', figsize=(10,6))` |
+| Annotate a chart | an arrow: <br> `plt.annotate('', xy=(32, 70), xytext=(28, 20), xycoords='data', arrowprops=dict(arrowstyle='->', connectionstyle='arc3', color='blue', lw=2))` <br> a piece of text <br> `plt.annotate('a piece of text', xy=(28, 30), rotation=72.5, va='bottom', ha='left')` |
