@@ -40,3 +40,4 @@
 | Horizontal bar chart | `df.plot(kind='barh', figsize=(10,6))` |
 | Pie chart | `df.plot(kind='pie')` |
 | Box plot | `df.plot(kind='box')` |
+| Scatter plot | `df.plot(kind='scatter', x="columnx", y="columny")` |
