@@ -3,5 +3,6 @@
 |  What  |  How  |
 |----|----|
 | Import numpy | `import numpy as np` |
+| Matrix of zeros | `np.zeros((rows, columns))` |
 | Histogram | `count, bin_edges = np.histogram(array_like, bins=10)` |
 | Fit a polynom to a dataset | `fit = np.polyfit(x, y, deg=1)` |
