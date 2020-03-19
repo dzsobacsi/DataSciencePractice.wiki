@@ -26,6 +26,7 @@
 | Sort according to a column | `df.sort_values(['column'], ascending=False, inplace=True)` |
 | Select a row | `df.loc[index]` |
 | Select a part of a row | `df.loc[index, ["names", "of", "the", "columns"]]` |
+| Select based on row and column index | `df.iloc[0:5, :]` |
 | Filtering | `df[df["column"] == value]` | 
 | Select one cell | `df.loc[index, column]` <br> `df.iloc[[x, y]]`|
 | Group and sum <br> *after groupby, it is necessary to use some function like sum, count, mean, std, etc.* | `df.groupby("column", axis = 0).sum()` |
