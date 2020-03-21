@@ -31,6 +31,8 @@
 | Select one cell | `df.loc[index, column]` <br> `df.iloc[[x, y]]`|
 | Group and sum <br> *after groupby, it is necessary to use some function like sum, count, mean, std, etc.* | `df.groupby("column", axis = 0).sum()` |
 || **Manipulate data** |
+| Math operations over the dataframe | `df.sum(x)` <br> `df.mul(x)` <br> `df.div(x)` <br> etc. |
+| Round to 2 decimals | `df.round(2)` |
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
 | Pairwise correlation of columns | `df.corr()` |
 || **Plotting** |
