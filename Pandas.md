@@ -12,6 +12,8 @@
 | Number of rows and columns | `df.shape` |
 | Column info (name, non-null count, dtype of each column) | `df.info()` |
 | Statistical summary | `df.describe()` |
+| Covariance of data pairs | `df.cov()` |
+| Correlataion of data pairs | `df.corr()` |
 || **Manipulate columns** |
 | Select some columns | `df[['column1', 'column2']]` |
 | Delete a column | `df.drop('price',axis=1, inplace=True)` |
