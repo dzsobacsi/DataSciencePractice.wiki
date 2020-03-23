@@ -7,6 +7,7 @@
 || **Create plots** |
 | Visualize a matrix as a color map | `plt.matshow(matrix, cmap=colormap)` |
 | Scatter plot | `plt.scatter(df.columnx, df.columny,  color='blue')` |
+| Line plot (in red) | `plt.plot(xarray, yarray, '-r')` |
 || **Decorate plots** |
 | Add title | `plt.title("title")` |
 | Add axis label | `plt.xlabel("label")` <br> `plt.ylabel("label")` |
