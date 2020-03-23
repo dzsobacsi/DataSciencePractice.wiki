@@ -6,6 +6,7 @@
 | Import matplotlib| `import matplotlib as mpl` <br> `import matplotlib.pyplot as plt` |
 || **Create plots** |
 | Visualize a matrix as a color map | `plt.matshow(matrix, cmap=colormap)` |
+| Scatter plot | `plt.scatter(df.columnx, df.columny,  color='blue')` |
 || **Decorate plots** |
 | Add title | `plt.title("title")` |
 | Add axis label | `plt.xlabel("label")` <br> `plt.ylabel("label")` |
