@@ -19,6 +19,8 @@ Y_poly = poly.fit_transform(Y)
 from sklearn.linear_model import LinearRegression
 lre=LinearRegression()
 lre.fit(x_train, y_train)
+print(lre.coef_)
+print(lre.intercept_)
 print(lre.score(x_test, y_test))
 ```
 
