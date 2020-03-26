@@ -10,6 +10,7 @@
 | Line plot (in red) | `plt.plot(xarray, yarray, '-r')` |
 | Bar plot | `plt.bar(categories_array, numerical_array)` |
 | Horizontal bar plot | `plt.barh(categories_array, numerical_array)` |
+| Histogram | `plt.hist(data)` |
 || **Decorate plots** |
 | Add title | `plt.title("title")` |
 | Add axis label | `plt.xlabel("label")` <br> `plt.ylabel("label")` |
