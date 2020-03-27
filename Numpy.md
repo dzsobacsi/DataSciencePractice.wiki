@@ -3,6 +3,7 @@
 |  What  |  How  |
 |----|----|
 | Import numpy | `import numpy as np` |
+| Shape of an ndarray | `nda.shape` |
 | Matrix of zeros | `np.zeros((rows, columns))` |
 | Matrix with random numbers | `np.random.rand(rows, columns)` | 
 | Range | `np.arange(0, 10, 0.1)` |
