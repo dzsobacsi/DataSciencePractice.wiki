@@ -14,6 +14,7 @@
 | Statistical summary | `df.describe()` |
 | Covariance of data pairs | `df.cov()` |
 | Correlataion of data pairs | `df.corr()` |
+| Numpy array of the dataframe | `df.values` |
 || **Manipulate columns** |
 | Select some columns | `df[['column1', 'column2']]` |
 | Delete a column | `df.drop('price',axis=1, inplace=True)` |
