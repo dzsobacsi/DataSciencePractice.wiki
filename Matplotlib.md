@@ -5,12 +5,13 @@
 || **Set up and read data** |
 | Import matplotlib| `import matplotlib as mpl` <br> `import matplotlib.pyplot as plt` |
 || **Create plots** |
-| Visualize a matrix as a color map | `plt.matshow(matrix, cmap=colormap)` |
 | Scatter plot | `plt.scatter(df.columnx, df.columny,  color='blue')` |
 | Line plot (in red) | `plt.plot(xarray, yarray, '-r')` |
 | Bar plot | `plt.bar(categories_array, numerical_array)` |
 | Horizontal bar plot | `plt.barh(categories_array, numerical_array)` |
 | Histogram | `plt.hist(data)` |
+| Visualize a matrix as a color map | `plt.matshow(matrix, cmap=colormap)` |
+| Plot an image <br> *X can be scalar, RGB or RGBA* | `plt.imshow(X)` |
 || **Decorate plots** |
 | Add title | `plt.title("title")` |
 | Add axis label | `plt.xlabel("label")` <br> `plt.ylabel("label")` |
