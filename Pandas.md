@@ -37,7 +37,7 @@
 | Math operations over the dataframe | `df.add(x)` <br> `df.mul(x)` <br> `df.div(x)` <br> etc. |
 | Round to 2 decimals | `df.round(2)` |
 | Replace NaN to something |  `df['column'].replace(np.nan, something, inplace=True)`  |
-| Remove rows where the value of the given column cannot be converted to a number | `df = df[pd.to_numeric(df['column'], errors='coerce').notnull()]` |
+| Remove rows where the value of the given column cannot be converted to a number <br> *The term in the bracket is a boolean vector* | `df = df[pd.to_numeric(df['column'], errors='coerce').notnull()]` |
 || **Plotting** |
 | Line plot (either of a series or a dataframe) | `df.plot(kind='line', figsize=(10,6))` |
 | Area plot | `df.plot(kind='area', alpha=0.25, stacked=False, figsize=(10,6))` |
