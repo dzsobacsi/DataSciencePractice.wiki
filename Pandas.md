@@ -6,6 +6,8 @@
 | Import pandas| `import pandas as pd` |
 | Read a csv to a dataframe | `df = pd.read_csv("https:\\....")` |
 | Read a Excel to a dataframe | `import xlrd` <br> `df = pd.read_excel("https:\\....", skiprows=range(10), skipfooter=2)` |
+|| **General functions** |
+| Convert categorical data into dummy variables | `pd.get_dummies(df['column'])` |
 || **Basic info of the dataframe** |
 | Head | `df.head()` |
 | Data type of each column | `df.dtypes` |
